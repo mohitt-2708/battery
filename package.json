@@ -1,0 +1,25 @@
+{
+  "name": "battery",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Battery \u2014 premium AI chat app with a zero-dependency Node backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node tests/smoke.mjs",
+    "test:py": "python3 tests/smoke_py.py",
+    "check": "node --check server.js && python3 -m py_compile server.py && npm test && npm run test:py"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "author": "Boss",
+  "keywords": [
+    "ai",
+    "chat",
+    "battery"
+  ],
+  "type": "commonjs"
+}
